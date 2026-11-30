@@ -60,7 +60,7 @@ function takeScreenshotsUntilMatch(args, options, remainingAttempts) {
             throw new Error(result.error);
         }
         cy.log("Retrying after 200ms");
-        cy.wait(200);
+        cy.wait(200); // eslint-disable-line sonarjs/no-fixed-wait-in-tests -- technical debt
         takeScreenshotsUntilMatch(args, options, attemptsLeft);
     });
 }
