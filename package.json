@@ -89,7 +89,7 @@
     "@forsakringskassan/eslint-config-jest": "15.14.2",
     "@forsakringskassan/eslint-config-typescript": "15.14.0",
     "@forsakringskassan/jest-config": "30.4.7",
-    "@forsakringskassan/prettier-config": "3.7.15",
+    "@forsakringskassan/prettier-config": "3.7.17",
     "@html-validate/release-scripts": "7.7.0",
     "@jest/globals": "30.5.2",
     "@tsconfig/node22": "22.0.7",
