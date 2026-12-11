@@ -101,7 +101,7 @@
     "cypress": "16.5.0",
     "dts-bundle-generator": "10.0.0",
     "esbuild": "0.28.2",
-    "npm-pkg-lint": "5.6.1",
+    "npm-pkg-lint": "5.6.2",
     "npm-run-all2": "9.1.0",
     "typescript": "npm:@typescript/typescript6@6.0.2"
   },
