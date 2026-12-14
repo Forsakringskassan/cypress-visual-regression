@@ -92,7 +92,7 @@
     "@forsakringskassan/prettier-config": "3.7.17",
     "@html-validate/release-scripts": "7.8.0",
     "@jest/globals": "30.5.2",
-    "@tsconfig/node22": "22.0.7",
+    "@tsconfig/node22": "22.0.8",
     "@tsconfig/recommended": "1.0.14",
     "@tsconfig/strictest": "2.0.9",
     "@types/jest": "30.0.0",
