@@ -85,8 +85,8 @@
   },
   "devDependencies": {
     "@forsakringskassan/commitlint-config": "4.2.8",
-    "@forsakringskassan/eslint-config": "15.15.1",
-    "@forsakringskassan/eslint-config-jest": "15.15.0",
+    "@forsakringskassan/eslint-config": "15.15.3",
+    "@forsakringskassan/eslint-config-jest": "15.15.4",
     "@forsakringskassan/eslint-config-typescript": "15.15.0",
     "@forsakringskassan/jest-config": "30.4.7",
     "@forsakringskassan/prettier-config": "3.7.18",
